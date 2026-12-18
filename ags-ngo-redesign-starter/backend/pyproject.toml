@@ -1,0 +1,15 @@
+[project]
+name = "ags-ngo-backend"
+version = "0.2.0"
+description = "Atulya Gramoday Sangathan website backend"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+    "sqlalchemy>=2.0",
+    "python-dotenv>=1.0",
+    "pydantic[email]>=2.0",
+]
+
+[tool.uv]
+package = false

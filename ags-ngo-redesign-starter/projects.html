@@ -1,0 +1,559 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Our Projects | Atulya Gramoday Sangathan</title>
+
+    <link rel="stylesheet" href="assets/styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+        rel="stylesheet">
+
+    <style>
+        .projects-intro {
+            max-width: 1180px;
+            margin: 70px auto;
+            padding: 0 24px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 55px;
+            align-items: center;
+        }
+
+        .projects-intro img {
+            width: 100%;
+            height: 390px;
+            object-fit: cover;
+            border-radius: 9px;
+        }
+
+        .section-label {
+            color: #a67c42;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .projects-intro h2,
+        .projects-heading h2,
+        .project-approach h2,
+        .projects-cta h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(30px, 4vw, 44px);
+            line-height: 1.2;
+            color: #243b30;
+            margin: 14px 0 20px;
+        }
+
+        .projects-intro p,
+        .projects-heading p,
+        .project-approach p,
+        .projects-cta p {
+            color: #68746d;
+            font-size: 15px;
+            line-height: 1.9;
+        }
+
+        .projects-area {
+            max-width: 1180px;
+            margin: 85px auto;
+            padding: 0 24px;
+        }
+
+        .projects-heading {
+            text-align: center;
+            max-width: 720px;
+            margin: 0 auto 45px;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 28px;
+        }
+
+        .project-card {
+            background: #fff;
+            border: 1px solid #e9e9e3;
+            border-radius: 10px;
+            overflow: hidden;
+            transition: transform .25s ease, box-shadow .25s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0,0,0,.08);
+        }
+
+        .project-card img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .project-content {
+            padding: 27px;
+        }
+
+        .project-tag {
+            color: #a67c42;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 1.7px;
+            text-transform: uppercase;
+        }
+
+        .project-content h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 25px;
+            color: #243b30;
+            margin: 13px 0;
+        }
+
+        .project-content p {
+            color: #69746e;
+            font-size: 14px;
+            line-height: 1.9;
+            margin: 0;
+        }
+
+        .project-approach {
+            background: #213d30;
+            color: white;
+            padding: 75px 24px;
+            margin-top: 85px;
+        }
+
+        .approach-inner {
+            max-width: 1180px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 55px;
+            align-items: center;
+        }
+
+        .project-approach h2 {
+            color: white;
+        }
+
+        .project-approach p {
+            color: #d3ddd5;
+        }
+
+        .approach-inner img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 9px;
+        }
+
+        .project-note {
+            background: #f5f5ef;
+            padding: 28px;
+            border-left: 4px solid #a67c42;
+            margin-top: 45px;
+            color: #59665e;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .projects-cta {
+            text-align: center;
+            padding: 80px 24px;
+            background: #fff;
+        }
+
+        .projects-cta p {
+            max-width: 650px;
+            margin: 0 auto 25px;
+        }
+
+        @media (max-width: 800px) {
+            .projects-intro,
+            .approach-inner {
+                gap: 30px;
+            }
+
+            .project-card img {
+                height: 240px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .projects-intro,
+            .approach-inner {
+                grid-template-columns: 1fr;
+            }
+
+            .projects-intro img,
+            .approach-inner img {
+                height: 270px;
+            }
+
+            .project-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .project-card img {
+                height: 230px;
+            }
+
+            .project-content {
+                padding: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- TOPBAR -->
+
+    <div class="topbar">
+        <span>Building stronger rural communities</span>
+        <span>Gopalganj, Bihar ·
+            <a href="tel:06156796998">06156-796998</a>
+        </span>
+    </div>
+
+    <!-- HEADER -->
+
+    <header class="site-header">
+
+        <a class="brand" href="index.html">
+            <img class="brand-logo" src="assets/ags-logo.webp"
+                alt="Atulya Gramoday Sangathan logo">
+
+            <span>
+                <b>ATULYA</b>
+                <small>GRAMODAY SANGATHAN</small>
+            </span>
+        </a>
+
+        <button class="menu-toggle" aria-label="Open navigation">☰</button>
+
+        <nav class="nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">Who We Are</a>
+            <a href="programs.html">Our Work</a>
+            <a href="projects.html">Projects</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="events.html">News & Events</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+            <button class="lang-btn" data-lang-toggle>हिन्दी</button>
+            <a class="btn btn-small btn-dark" href="donate.html">Donate ↗</a>
+        </div>
+
+    </header>
+
+    <!-- HERO -->
+
+    <section class="page-hero">
+        <p class="eyebrow">OUR PROJECTS</p>
+
+        <h1>Turning community needs into meaningful action.</h1>
+
+        <p>
+            Exploring opportunities for education, well-being,
+            sustainable livelihoods and stronger rural communities.
+        </p>
+    </section>
+
+    <!-- INTRODUCTION -->
+
+    <section class="projects-intro">
+
+        <div>
+            <span class="section-label">OUR COMMITMENT</span>
+
+            <h2>Small steps can create meaningful change.</h2>
+
+            <p>
+                Atulya Gramoday Sangathan believes that sustainable
+                rural development requires participation,
+                awareness and opportunities for local communities.
+            </p>
+
+            <p>
+                Our project themes reflect important areas where
+                collective effort and community involvement can
+                contribute to a better future.
+            </p>
+        </div>
+
+        <div>
+            <img src="assets/organization-event.webp"
+                alt="Organisation community event">
+        </div>
+
+    </section>
+
+    <!-- PROJECT THEMES -->
+
+    <section class="projects-area">
+
+        <div class="projects-heading">
+
+            <span class="section-label">AREAS OF INITIATIVE</span>
+
+            <h2>Explore our project themes</h2>
+
+            <p>
+                These themes highlight areas of potential
+                community-focused work. 
+            </p>
+
+        </div>
+
+        <div class="project-grid">
+
+            <!-- EDUCATION -->
+
+            <article class="project-card">
+
+                <img src="assets/women-awareness-display.webp"
+                    alt="Community awareness and educational display">
+
+                <div class="project-content">
+
+                    <span class="project-tag">01 / EDUCATION</span>
+
+                    <h3>Community Education & Awareness</h3>
+
+                    <p>
+                        Encouraging access to learning, educational
+                        awareness and opportunities for children,
+                        young people and rural families.
+                    </p>
+
+                </div>
+
+            </article>
+
+            <!-- HEALTH -->
+
+            <article class="project-card">
+
+                <img src="assets/stethoscope.jpg.jpg"
+                    alt="Medical stethoscope and healthcare equipment">
+
+                <div class="project-content">
+
+                    <span class="project-tag">02 / HEALTH</span>
+
+                    <h3>Health & Family Well-being</h3>
+
+                    <p>
+                        Highlighting the importance of hygiene,
+                        preventive healthcare, health awareness
+                        and family well-being in rural communities.
+                    </p>
+
+                </div>
+
+            </article>
+
+            <!-- WOMEN -->
+
+            <article class="project-card">
+
+                <img src="assets/jalalpur-community-workshop.webp"
+                    alt="Community workshop and participation">
+
+                <div class="project-content">
+
+                    <span class="project-tag">03 / WOMEN & COMMUNITY</span>
+
+                    <h3>Women Participation & Empowerment</h3>
+
+                    <p>
+                        Encouraging women's participation,
+                        confidence, skills and involvement
+                        in local community development.
+                    </p>
+
+                </div>
+
+            </article>
+
+            <!-- AGRICULTURE -->
+
+            <article class="project-card">
+
+                <img src="assets/golden-wheat.jpg.jpg"
+                    alt="Golden wheat grains representing agriculture">
+
+                <div class="project-content">
+
+                    <span class="project-tag">04 / AGRICULTURE</span>
+
+                    <h3>Sustainable Agriculture & Livelihoods</h3>
+
+                    <p>
+                        Recognising the importance of agriculture,
+                        rural livelihoods, environmental awareness
+                        and sustainable development.
+                    </p>
+
+                </div>
+
+            </article>
+
+        </div>
+
+        <div class="project-note">
+            <strong>About these project themes:</strong>
+            The sections above describe areas of interest and
+            potential initiatives. They should not be interpreted
+            as proof of completed or currently active projects.
+            
+        </div>
+
+    </section>
+
+    <!-- COMMUNITY APPROACH -->
+
+    <section class="project-approach">
+
+        <div class="approach-inner">
+
+            <div>
+
+                <span class="section-label">COMMUNITY FIRST</span>
+
+                <h2>Development begins with listening to people.</h2>
+
+                <p>
+                    Every village has its own needs, experiences
+                    and aspirations. Understanding these local
+                    priorities is an important step towards
+                    meaningful development.
+                </p>
+
+                <p>
+                    We believe in encouraging participation,
+                    building awareness and supporting collective
+                    efforts for stronger rural communities.
+                </p>
+
+            </div>
+
+            <div>
+                <img src="assets/village-field-interaction.webp"
+                    alt="Interaction with members of a rural community">
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- COLLABORATION -->
+
+    <section class="projects-cta">
+
+        <span class="section-label">LET'S COLLABORATE</span>
+
+        <h2>Have an idea to support rural communities?</h2>
+
+        <p>
+            We welcome conversations with individuals,
+            volunteers and organisations interested in
+            exploring opportunities for rural development.
+        </p>
+
+        <a class="btn btn-dark" href="contact.html">
+            Get in Touch ↗
+        </a>
+
+        <a class="btn btn-small" href="donate.html">
+            Support Our Work
+        </a>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer-main">
+
+            <div>
+
+                <a class="brand brand-footer" href="index.html">
+
+                    <img class="brand-logo" src="assets/ags-logo.webp"
+                        alt="Atulya Gramoday Sangathan logo">
+
+                    <span>
+                        <b>ATULYA</b>
+                        <small>GRAMODAY SANGATHAN</small>
+                    </span>
+
+                </a>
+
+                <p>
+                    Working together for stronger,
+                    more resilient rural communities.
+                </p>
+
+            </div>
+
+            <div>
+                <b>Explore</b>
+                <a href="about.html">About us</a>
+                <a href="programs.html">Our work</a>
+                <a href="projects.html">Projects</a>
+            </div>
+
+            <div>
+                <b>Get involved</b>
+                <a href="donate.html">Donate</a>
+                <a href="contact.html">Volunteer</a>
+                <a href="events.html">News & events</a>
+            </div>
+
+            <div>
+                <b>Contact</b>
+                <span>Gopalganj, Bihar, India</span>
+                <a href="tel:06156796998">06156-796998</a>
+                <a href="mailto:28ags09@gmail.com">28ags09@gmail.com</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <span>© 2026 Atulya Gramoday Sangathan</span>
+
+            <span></span>
+
+            <a href="login.html">Member / Admin login</a>
+
+        </div>
+
+    </footer>
+
+    <!-- WHATSAPP -->
+
+    <a class="whatsapp-float"
+        href="https://wa.me/919473477077"
+        target="_blank"
+        rel="noopener">
+        ☏
+    </a>
+
+    <script src="assets/app.js"></script>
+
+</body>
+</html>

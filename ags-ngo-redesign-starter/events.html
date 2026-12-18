@@ -1,0 +1,452 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>News & Events | Atulya Gramoday Sangathan</title>
+
+    <link rel="stylesheet" href="assets/styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+        rel="stylesheet">
+
+    <style>
+        .events-hero {
+            background: #f4f6ef;
+            padding: 65px 7%;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 45px;
+        }
+
+        .events-hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(38px, 5vw, 58px);
+            line-height: 1.15;
+            color: #263d2d;
+            margin: 15px 0;
+        }
+
+        .events-hero p {
+            color: #657064;
+            line-height: 1.8;
+            max-width: 520px;
+        }
+
+        .events-hero img {
+            width: 100%;
+            height: 370px;
+            object-fit: cover;
+            border-radius: 16px;
+        }
+
+        .events-main {
+            max-width: 1100px;
+            margin: auto;
+            padding: 75px 25px;
+        }
+
+        .events-title {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .events-title h2 {
+            font-family: 'Playfair Display', serif;
+            color: #263d2d;
+            font-size: 36px;
+            margin: 12px 0;
+        }
+
+        .events-title p {
+            color: #6b7469;
+            line-height: 1.7;
+        }
+
+        .empty-events {
+            max-width: 780px;
+            margin: auto;
+            text-align: center;
+            padding: 45px 30px;
+            background: #f8f9f5;
+            border: 1px solid #e4e9dd;
+            border-radius: 16px;
+        }
+
+        .empty-events-icon {
+            width: 78px;
+            height: 78px;
+            margin: 0 auto 20px;
+            border-radius: 50%;
+            background: #e7efdf;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 35px;
+        }
+
+        .empty-events h3 {
+            font-family: 'Playfair Display', serif;
+            color: #294832;
+            font-size: 27px;
+            margin-bottom: 12px;
+        }
+
+        .empty-events p {
+            color: #687267;
+            line-height: 1.8;
+            max-width: 580px;
+            margin: auto;
+        }
+
+        .event-info {
+            padding: 10px 0 80px;
+        }
+
+        .event-info-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .event-info-card {
+            padding: 28px;
+            border: 1px solid #e7e9e2;
+            border-radius: 14px;
+            background: #fff;
+            transition: transform .25s ease, box-shadow .25s ease;
+        }
+
+        .event-info-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, .07);
+        }
+
+        .event-info-card .icon {
+            font-size: 29px;
+            margin-bottom: 17px;
+        }
+
+        .event-info-card h3 {
+            font-family: 'Playfair Display', serif;
+            color: #294832;
+            font-size: 22px;
+            margin-bottom: 12px;
+        }
+
+        .event-info-card p {
+            color: #6a7369;
+            line-height: 1.8;
+            font-size: 14px;
+        }
+
+        .events-bottom {
+            max-width: 1100px;
+            margin: 0 auto 75px;
+            padding: 50px 25px;
+            background: #294832;
+            color: white;
+            text-align: center;
+            border-radius: 16px;
+        }
+
+        .events-bottom h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 32px;
+            margin-bottom: 13px;
+        }
+
+        .events-bottom p {
+            color: #e1e9df;
+            line-height: 1.8;
+            max-width: 600px;
+            margin: 0 auto 22px;
+        }
+
+        .events-bottom a {
+            display: inline-block;
+            padding: 13px 25px;
+            background: #fff;
+            color: #294832;
+            text-decoration: none;
+            font-weight: 700;
+            border-radius: 5px;
+        }
+
+        @media(max-width: 850px) {
+            .events-hero {
+                grid-template-columns: 1fr;
+                padding: 45px 6%;
+            }
+
+            .events-hero img {
+                height: 290px;
+            }
+
+            .event-info-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .events-bottom {
+                margin-left: 18px;
+                margin-right: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Top Bar -->
+    <div class="topbar">
+        <span>Building stronger rural communities</span>
+        <span>Gopalganj, Bihar ·
+            <a href="tel:06156796998">06156-796998</a>
+        </span>
+    </div>
+
+    <!-- Header -->
+    <header class="site-header">
+
+        <a class="brand" href="index.html">
+            <img class="brand-logo" src="assets/ags-logo.webp"
+                alt="Atulya Gramoday Sangathan logo">
+
+            <span>
+                <b>ATULYA</b>
+                <small>GRAMODAY SANGATHAN</small>
+            </span>
+        </a>
+
+        <button class="menu-toggle" aria-label="Open navigation">☰</button>
+
+        <nav class="nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">Who We Are</a>
+            <a href="programs.html">Our Work</a>
+            <a href="projects.html">Projects</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="events.html" class="active">News & Events</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+            <button class="lang-btn" data-lang-toggle>हिन्दी</button>
+            <a class="btn btn-small btn-dark" href="donate.html">Donate ↗</a>
+        </div>
+
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="events-hero">
+
+            <div>
+                <p class="eyebrow">WHAT'S HAPPENING</p>
+
+                <h1>Community Events & Updates.</h1>
+
+                <p>
+                    Stay connected with Atulya Gramoday Sangathan.
+                    Discover our community activities, organizational
+                    announcements and future programmes.
+                </p>
+            </div>
+
+            <div>
+                <img src="assets/organization-event.webp"
+                    alt="Community members participating in an organizational activity">
+            </div>
+
+        </section>
+
+        <!-- Upcoming Events -->
+        <section class="events-main">
+
+            <div class="events-title">
+                <p class="eyebrow">STAY INFORMED</p>
+
+                <h2>Upcoming Events</h2>
+
+                <p>
+                    Find updates about future programmes and community
+                    activities organized by our organization.
+                </p>
+            </div>
+
+            <div class="empty-events">
+
+                <div class="empty-events-icon">📅</div>
+
+                <h3>No Upcoming Events</h3>
+
+                <p>
+                    There are currently no upcoming events scheduled.
+                    We look forward to sharing future community programmes,
+                    awareness activities and organizational announcements
+                    with you. Please check back soon.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- Updates Section -->
+        <section class="event-info">
+
+            <div class="container">
+
+                <div class="events-title">
+                    <p class="eyebrow">EXPLORE MORE</p>
+
+                    <h2>Stay Connected With Our Work</h2>
+
+                    <p>
+                        Learn more about our community engagement and
+                        organizational updates.
+                    </p>
+                </div>
+
+                <div class="event-info-grid">
+
+                    <article class="event-info-card">
+
+                        <div class="icon">📢</div>
+
+                        <h3>Announcements</h3>
+
+                        <p>
+                            Important notices and official organizational
+                            updates will be published here when available.
+                        </p>
+
+                    </article>
+
+                    <article class="event-info-card">
+
+                        <div class="icon">🤝</div>
+
+                        <h3>Community Activities</h3>
+
+                        <p>
+                            Learn about our community engagement and
+                            awareness initiatives through verified
+                            photographs and updates.
+                        </p>
+
+                    </article>
+
+                    <article class="event-info-card">
+
+                        <div class="icon">📸</div>
+
+                        <h3>Photo Stories</h3>
+
+                        <p>
+                            Explore photographs and visual stories
+                            from our community activities in the
+                            organization gallery.
+                        </p>
+
+                        <a href="gallery.html">Explore Gallery →</a>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Contact CTA -->
+        <section class="events-bottom">
+
+            <h2>Stay in Touch With Us</h2>
+
+            <p>
+                Have a question or want to learn more about our
+                community initiatives? We would be happy to hear from you.
+            </p>
+
+            <a href="contact.html">Contact Our Organization →</a>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="footer-main">
+
+            <div>
+                <a class="brand brand-footer" href="index.html">
+
+                    <img class="brand-logo" src="assets/ags-logo.webp"
+                        alt="Atulya Gramoday Sangathan logo">
+
+                    <span>
+                        <b>ATULYA</b>
+                        <small>GRAMODAY SANGATHAN</small>
+                    </span>
+
+                </a>
+
+                <p>
+                    Working together for stronger, more resilient
+                    rural communities.
+                </p>
+            </div>
+
+            <div>
+                <b>Explore</b>
+                <a href="about.html">About us</a>
+                <a href="programs.html">Our work</a>
+                <a href="projects.html">Projects</a>
+                <a href="gallery.html">Gallery</a>
+            </div>
+
+            <div>
+                <b>Get involved</b>
+                <a href="donate.html">Donate</a>
+                <a href="contact.html">Volunteer</a>
+                <a href="events.html">News & events</a>
+            </div>
+
+            <div>
+                <b>Contact</b>
+                <span>Gopalganj, Bihar, India</span>
+                <a href="tel:06156796998">06156-796998</a>
+                <a href="mailto:28ags09@gmail.com">28ags09@gmail.com</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 Atulya Gramoday Sangathan</span>
+            <span>Atulya Gramodaya Sangathan</span>
+            <a href="login.html">Member / Admin login</a>
+        </div>
+
+    </footer>
+
+    <!-- WhatsApp -->
+    <a class="whatsapp-float"
+        href="https://wa.me/919473477077"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Contact us on WhatsApp">☏</a>
+
+    <script src="assets/app.js"></script>
+
+</body>
+</html>

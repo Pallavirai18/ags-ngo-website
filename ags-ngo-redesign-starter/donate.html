@@ -1,0 +1,343 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Donate | Atulya Gramoday Sangathan</title>
+
+    <meta name="description" content="Support rural community development through Atulya Gramoday Sangathan. Learn about donation options and contact our organization.">
+
+    <link rel="stylesheet" href="assets/styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Topbar -->
+    <div class="topbar">
+        <span>Building stronger rural communities</span>
+        <span>
+            Gopalganj, Bihar ·
+            <a href="tel:06156796998">06156-796998</a>
+        </span>
+    </div>
+
+    <!-- Header -->
+    <header class="site-header">
+
+        <a class="brand" href="index.html">
+            <img class="brand-logo"
+                 src="assets/ags-logo.webp"
+                 alt="Atulya Gramoday Sangathan logo">
+
+            <span>
+                <b>ATULYA</b>
+                <small>GRAMODAY SANGATHAN</small>
+            </span>
+        </a>
+
+        <button class="menu-toggle" aria-label="Open navigation">
+            ☰
+        </button>
+
+        <nav class="nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">Who We Are</a>
+            <a href="programs.html">Our Work</a>
+            <a href="projects.html">Projects</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="events.html">News & Events</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+            <button class="lang-btn" data-lang-toggle>
+                हिन्दी
+            </button>
+
+            <a class="btn btn-small btn-dark" href="donate.html">
+                Donate ↗
+            </a>
+        </div>
+
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+
+        <p class="eyebrow">SUPPORT OUR WORK</p>
+
+        <h1>Your support can move a village forward.</h1>
+
+        <p>
+            Your contribution can help support education,
+            healthcare, women's empowerment and rural
+            community development.
+        </p>
+
+    </section>
+
+    <!-- Donation Section -->
+    <section class="content-wrap two-col">
+
+        <!-- Donation Payment Information -->
+        <div>
+
+            <h2>Donate securely</h2>
+
+            <p>
+                Support the work of Atulya Gramoday Sangathan
+                through the listed UPI donation channel.
+                Please confirm the official recipient details
+                with the organization before transferring funds.
+            </p>
+
+            <!-- QR Code -->
+            <div class="donation-qr-wrap">
+
+                <img
+                    class="donation-qr"
+                    src="assets/donation-qr.jpg"
+                    alt="Donation QR code supplied for Atulya Gramoday Sangathan"
+                >
+
+                <p class="muted">
+                    Scan the QR code using your UPI app.
+                    Verify the recipient name before making
+                    a payment.
+                </p>
+
+            </div>
+
+            <!-- UPI Details -->
+            <div class="notice">
+
+                <b>Official UPI ID listed on the previous website</b>
+
+                <br>
+
+                <span id="upi-id">
+                    MSATULYAGRAMODAYSANGATHAN.eazypay@icici
+                </span>
+
+                <br>
+
+                <button
+                    class="btn btn-outline"
+                    style="margin-top:12px"
+                    type="button"
+                    data-copy-upi
+                >
+                    Copy UPI ID
+                </button>
+
+            </div>
+
+            <p class="muted">
+                Online payment gateway checkout, automated
+                donation receipts and 80G receipt handling
+                are not currently connected. Please contact
+                the organization for confirmation of donation
+                and tax-related details.
+            </p>
+
+        </div>
+
+        <!-- Donation Enquiry Form -->
+        <div class="form-card">
+
+            <h2>Donation enquiry</h2>
+
+            <p>
+                Interested in supporting our work?
+                Send us your details and our team will
+                contact you.
+            </p>
+
+            <form id="donation-enquiry-form">
+
+                <label for="donor-name">Full name</label>
+
+                <input
+                    type="text"
+                    id="donor-name"
+                    name="name"
+                    placeholder="Enter your full name"
+                    minlength="2"
+                    maxlength="100"
+                    required
+                >
+
+                <label for="donor-contact">Email or phone number</label>
+
+                <input
+                    type="text"
+                    id="donor-contact"
+                    name="contact"
+                    placeholder="Enter your email or mobile number"
+                    minlength="5"
+                    maxlength="150"
+                    required
+                >
+
+                <label for="donation-amount">
+                    Donation amount (₹)
+                </label>
+
+                <input
+                    type="number"
+                    id="donation-amount"
+                    name="amount"
+                    placeholder="Enter amount (optional)"
+                    min="1"
+                    step="1"
+                >
+
+                <label for="donation-purpose">
+                    Donation purpose
+                </label>
+
+                <select
+                    id="donation-purpose"
+                    name="purpose"
+                    required
+                >
+                    <option value="General support">
+                        General support
+                    </option>
+
+                    <option value="Education">
+                        Education
+                    </option>
+
+                    <option value="Health">
+                        Health
+                    </option>
+
+                    <option value="Women empowerment">
+                        Women empowerment
+                    </option>
+
+                    <option value="Other">
+                        Other
+                    </option>
+
+                </select>
+
+                <button
+                    class="btn btn-dark"
+                    type="submit"
+                    id="donation-submit"
+                >
+                    Submit enquiry
+                </button>
+
+                <p
+                    id="donation-result"
+                    class="form-result muted"
+                    role="status"
+                    aria-live="polite"
+                ></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="footer-main">
+
+            <div>
+
+                <a class="brand brand-footer" href="index.html">
+
+                    <img
+                        class="brand-logo"
+                        src="assets/ags-logo.webp"
+                        alt="Atulya Gramoday Sangathan logo"
+                    >
+
+                    <span>
+                        <b>ATULYA</b>
+                        <small>GRAMODAY SANGATHAN</small>
+                    </span>
+
+                </a>
+
+                <p>
+                    Working together for stronger,
+                    more resilient rural communities.
+                </p>
+
+            </div>
+
+            <div>
+                <b>Explore</b>
+                <a href="about.html">About us</a>
+                <a href="programs.html">Our work</a>
+                <a href="projects.html">Projects</a>
+            </div>
+
+            <div>
+                <b>Get involved</b>
+                <a href="donate.html">Donate</a>
+                <a href="contact.html">Volunteer</a>
+                <a href="events.html">News & events</a>
+            </div>
+
+            <div>
+                <b>Contact</b>
+                <span>Gopalganj, Bihar, India</span>
+                <a href="tel:06156796998">06156-796998</a>
+                <a href="mailto:28ags09@gmail.com">
+                    28ags09@gmail.com
+                </a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <span>
+                © 2026 Atulya Gramoday Sangathan
+            </span>
+
+            <span>
+                Verify organizational and legal information
+                before publishing.
+            </span>
+
+            <a href="login.html">
+                Member / Admin login
+            </a>
+
+        </div>
+
+    </footer>
+
+    <!-- WhatsApp -->
+    <a
+        class="whatsapp-float"
+        href="https://wa.me/919473477077"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Contact us on WhatsApp"
+    >
+        ☏
+    </a>
+
+    <!-- JavaScript -->
+    <script src="assets/app.js"></script>
+    <script src="assets/donation-form.js"></script>
+
+</body>
+</html>
